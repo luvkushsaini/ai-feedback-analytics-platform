@@ -1,0 +1,8 @@
+target/
+bin/
+node_modules/
+*.class
+.env
+application.properties
+.idea/
+.vscode/
